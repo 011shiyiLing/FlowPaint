@@ -1,5 +1,8 @@
 # FlowPaint
 
+[![Artifacts Available](https://img.shields.io/badge/Artifacts-Available-%23F39C12)](https://www.acm.org/publications/policies/artifact-review-and-badging-current)
+[![Artifacts Evaluated — Functional](https://img.shields.io/badge/Artifacts%20Evaluated-Functional-%233498DB)](https://www.acm.org/publications/policies/artifact-review-and-badging-current)
+
 📄 **Paper:** [One-Prompt Censorship Evasion via Generative Diffusion Models](https://doi.org/10.1145/3856970), Proc. ACM Netw. 4, CoNEXT4 (CoNEXT 2026)
 
 FlowPaint reframes censorship evasion as a semantic image-to-image editing task. It
